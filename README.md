@@ -48,7 +48,7 @@ Operational internal workflow integrating AI research, structured CRM synchroniz
 
 Interactive executive decision-support prototype.
 
-[Read the case study →](case-studies/03-executive-command-center.md) · [Watch the public demonstration →](https://youtu.be/nYk49WgqRL4)
+[Read the case study →](case-studies/03-executive-command-center.md) · [Watch Product Walkthrough](https://www.automategrowthpartners.com/innovation/demonstrations#command-center)
 
 ![Executive Command Center application screenshot using fictional Meridian Enterprises demonstration data](assets/command-center.png)
 

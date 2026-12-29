@@ -16,7 +16,7 @@ My professional foundation spans regulated financial services, federal program e
 
 ## Selected initiatives
 
-[AI Commercial Studio](case-studies/01-ai-commercial-studio.md) · [Intelligent revenue operations](case-studies/02-intelligent-revenue-operations.md) · [Executive Operations Command Center](case-studies/03-executive-command-center.md) · [The Association Record](case-studies/04-the-association-record.md) · [Technical competencies](COMPETENCIES.md)
+[AI Commercial Studio](case-studies/01-ai-commercial-studio.md) · [Intelligent Revenue Operations](case-studies/02-intelligent-revenue-operations.md) · [Executive Operations Command Center](case-studies/03-executive-command-center.md) · [The Association Record](case-studies/04-the-association-record.md) · [Technical Competencies](COMPETENCIES.md)
 
 ### 01 | AI Commercial Studio
 
@@ -30,7 +30,7 @@ Implemented Gemini and Veo integrations; documented live video-generation checkp
 
 *Conceptual orchestration architecture from the approved case study; not an application screenshot.*
 
-### 02 | Intelligent revenue operations
+### 02 | Intelligent Revenue Operations
 
 **Agentic research architecture, context engineering, data integration, loop engineering, communication intelligence and human approval controls**
 

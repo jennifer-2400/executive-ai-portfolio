@@ -37,7 +37,7 @@ flowchart TD
 
 ## Implementation evidence
 
-[Watch the Executive Operations Command Center demonstration](https://youtu.be/nYk49WgqRL4)
+[Watch Product Walkthrough](https://www.automategrowthpartners.com/innovation/demonstrations#command-center)
 
 The interactive experience demonstrates integrated executive visibility across the strategic, financial, portfolio and governance dimensions using Meridian Enterprises, a fictional organization. The product demonstration communicates both the executive operating-model concept and its practical interface.
 

@@ -2,27 +2,43 @@
 
 ![Executive technical portfolio: Applied AI and Enterprise Transformation](assets/executive-banner.png)
 
-**Applied AI Strategy & Deployment | Enterprise Transformation | Intelligent Automation**
+**AI Strategy, Deployment & Adoption | Enterprise Transformation | Strategic Operations**
 
-Independent Consultant · Strategic Operations · Technical Product Delivery · Commercial Innovation
+Independent Consultant | AI & Business Transformation
 
-I operate at the intersection of applied artificial intelligence, enterprise transformation, strategic operations, technical product delivery and commercial innovation. I translate complex business requirements into governed AI solutions, intelligent workflow architectures and decision systems that connect technology investment to organizational performance.
+Technical Product Leadership | Decision Intelligence | Agentic Systems & Governance
 
-My work encompasses multimodal LLM integration, provider orchestration, agentic workflow architecture, context and harness engineering, programmatic evaluation, execution resilience and operational resource governance. I combine business-led solution architecture with AI-assisted engineering, implementation oversight and evidence-based acceptance to advance initiatives from strategic opportunity through technical feasibility and operational execution.
+I connect executive strategy, financial and operational intelligence, systems architecture and AI-enabled engineering leadership to transform complex requirements into governed technology, disciplined execution and measurable organizational performance.
 
-My professional foundation spans regulated financial services, federal program execution across four procurement divisions, financial and operational intelligence, and independent consulting.
+My work encompasses multimodal LLM integration, provider orchestration, agentic workflow architecture, context and harness engineering, programmatic evaluation, execution resilience and resource governance. I translate business requirements into technical architecture, direct AI-assisted implementation and define acceptance criteria and verification to support evidence-based delivery. I am the inventor and founder of The Association Record, U.S. patent-pending institutional continuity software.
 
-[LinkedIn](https://www.linkedin.com/in/jenniferarmentrout09/) · [Automate Growth Partners](https://automategrowthpartners.com/) · [The Association Record](https://theassociationrecord.com/)
+My professional foundation spans regulated financial services, P&L accountability, executive governance, federal program execution supporting USDA Rural Development across four divisions, and independent consulting.
+
+**[View Executive Portfolio | AI Strategy & Enterprise Transformation (PDF)](https://drive.google.com/file/d/12twU28YuLePjYkCixIOXp-6DOAOqzEgR/view)**
+
+[LinkedIn](https://www.linkedin.com/in/jenniferarmentrout09/) · [Automate Growth Partners](https://www.automategrowthpartners.com/) · [The Association Record](https://theassociationrecord.com/)
 
 ## Selected initiatives
 
-[AI Commercial Studio](case-studies/01-ai-commercial-studio.md) · [Intelligent Revenue Operations](case-studies/02-intelligent-revenue-operations.md) · [Executive Operations Command Center](case-studies/03-executive-command-center.md) · [The Association Record](case-studies/04-the-association-record.md) · [Technical Competencies](COMPETENCIES.md)
+[The Association Record](case-studies/04-the-association-record.md) · [AI Commercial Studio](case-studies/01-ai-commercial-studio.md) · [Executive Operations Command Center](case-studies/03-executive-command-center.md) · [Intelligent Revenue Operations](case-studies/02-intelligent-revenue-operations.md) · [Technical Competencies](COMPETENCIES.md)
 
-### 01 | AI Commercial Studio
+### The Association Record | Flagship Technology Innovation
+
+**Institutional continuity software, evidence provenance, governed authority succession, requirements traceability, AI-enabled engineering orchestration and technology commercialization**
+
+U.S. Patent Pending; founder-directed functional institutional continuity software. Defined a 63-requirement traceability matrix and directed AI-assisted implementation and acceptance verification. Controlled synthetic restoration preserved 4,225 institutional records and 27 original files with zero differences; 596 automated checks passed.
+
+[Read the case study →](case-studies/04-the-association-record.md) · [Functional verification overview →](verification-summary.md) · [Watch the public demonstration →](https://theassociationrecord.com/#demonstration)
+
+![The Association Record platform screenshot using an illustrative fictional association](assets/tar-platform.webp)
+
+*Public website demonstration image featuring fictional association records.*
+
+### AI Commercial Studio
 
 **Multimodal AI orchestration, LLM integration, model routing, structured output validation, programmatic evaluation and computational resource governance**
 
-Implemented Gemini and Veo integrations; documented live video-generation checkpoint.
+Successful end-to-end Veo integration validated the multimodal orchestration architecture and controlled live-generation workflow.
 
 [Read the case study →](case-studies/01-ai-commercial-studio.md)
 
@@ -30,19 +46,7 @@ Implemented Gemini and Veo integrations; documented live video-generation checkp
 
 *Conceptual orchestration architecture from the approved case study; not an application screenshot.*
 
-### 02 | Intelligent Revenue Operations
-
-**Agentic research architecture, context engineering, data integration, loop engineering, communication intelligence and human approval controls**
-
-Operational internal workflow integrating AI research, structured CRM synchronization and executive draft preparation.
-
-[Read the case study →](case-studies/02-intelligent-revenue-operations.md)
-
-![Approved AGP professional portfolio diagram showing research, structured staging, import gatekeeper, master CRM, draft preparation and human approval](assets/revenue-operations.png)
-
-*Approved professional portfolio excerpt: abstracted workflow architecture.*
-
-### 03 | Executive Operations Command Center
+### Executive Operations Command Center
 
 **Enterprise decision intelligence, strategic portfolio governance, financial visibility, performance accountability and integrated operating-model design**
 
@@ -54,17 +58,17 @@ Interactive executive decision-support prototype.
 
 *Actual approved demonstration interface; all displayed financial and operating data are fictional.*
 
-### 04 | The Association Record
+### Intelligent Revenue Operations
 
-**Evidence provenance, institutional continuity, developer turnover, technical product strategy, intellectual property and technology commercialization**
+**Agentic research architecture, context engineering, data integration, loop engineering, communication intelligence and human approval controls**
 
-U.S. Patent Pending; interactive product prototype and public commercial demonstration.
+Implemented an integrated research-to-outreach operating system with automated data governance and human-authorized execution.
 
-[Read the case study →](case-studies/04-the-association-record.md) · [Watch the public demonstration →](https://theassociationrecord.com/#demonstration)
+[Read the case study →](case-studies/02-intelligent-revenue-operations.md)
 
-![The Association Record platform screenshot using an illustrative fictional association](assets/tar-platform.webp)
+![Approved AGP professional portfolio diagram showing research, structured staging, import gatekeeper, master CRM, draft preparation and human approval](assets/revenue-operations.png)
 
-*Public website demonstration image featuring fictional association records.*
+*Approved professional portfolio excerpt: abstracted workflow architecture.*
 
 ---
 
@@ -78,7 +82,7 @@ U.S. Patent Pending; interactive product prototype and public commercial demonst
 | Evaluation and resilience | Programmatic output evaluation, mock-provider validation, failure-path testing, bounded retries and polling, artifact integrity and resource controls |
 | Intelligent automation | Data synchronization, CRM orchestration, deduplication, contextual communication intelligence and feedback loops |
 | Executive decision intelligence | Strategic portfolio visibility, financial and operational signals, risk governance, KPI architecture and execution accountability |
-| Technical product delivery | Product conception, solution architecture, AI-assisted implementation, acceptance criteria, iterative validation and commercialization readiness |
+| Technical product delivery | Business-led architecture, requirements traceability, AI-enabled engineering orchestration, controlled release, acceptance and regression testing, resource governance and commercialization evaluation |
 
 [Explore the technical competency and project maturity matrix](COMPETENCIES.md)
 
@@ -96,6 +100,6 @@ Define business outcomes and operating constraints before committing resources. 
 
 ## Portfolio scope
 
-The case studies represent work through December 2026, with implementation evidence and project maturity identified in each study. Architecture diagrams are conceptual; original source, institutional records and proprietary intellectual property are maintained separately. Visual evidence is drawn from approved public-facing demonstrations and professional portfolio materials.
+The case studies distinguish operational internal workflows, engineering feasibility prototypes, interactive demonstrations and functional software verified against documented acceptance criteria. Conceptual architecture and illustrative product visuals are drawn from approved public-facing materials; original source and proprietary intellectual property are maintained separately.
 
 © 2026 Jennifer Armentrout. All rights reserved.

@@ -47,4 +47,4 @@ The interactive experience demonstrates integrated executive visibility across t
 
 The initiative demonstrates solution architecture grounded in how executives interpret signals, allocate resources, evaluate risk and govern execution. It integrates strategic operations and business intelligence into a cohesive technology-enabled operating model, reflecting the ability to translate organizational requirements into decision-oriented product delivery.
 
-[Automate Growth Partners](https://automategrowthpartners.com/)
+[Automate Growth Partners](https://www.automategrowthpartners.com/)
